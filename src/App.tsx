@@ -1,7 +1,6 @@
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { Footer } from './components/Footer'
 import Header from './components/Header'
-import { Home } from './components/Home'
 import {
   QueryClient,
   QueryClientProvider,
@@ -18,7 +17,7 @@ export function App() {
         <Card className="grow mx-auto w-full min-w-0 max-w-3xl">
           <CardContent>
             <QueryClientProvider client={queryClient}>
-              <Home />
+              <div>Content</div>
             </QueryClientProvider>
           </CardContent>
         </Card>
