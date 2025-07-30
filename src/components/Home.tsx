@@ -2,11 +2,13 @@ import { Button } from './ui/button'
 import { Card, CardHeader, CardDescription, CardContent } from './ui/card'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs'
 import { ExternalLink } from 'lucide-react'
-import { useState } from 'react'
+import { Suspense, useState } from 'react'
 import SendCodeByEmail from './SendCodeByEmail'
 import { FormSearchByCode } from './FormSearchByCode'
 import { FormSearchByUnit } from './FormSearchByUnit'
 import { Result } from './Result'
+import { format, subDays } from 'date-fns'
+import { FormSearchByUnitSkeleton } from './FormSearchByUnitSkeleton'
 
 export const Home = () => {
   const [showResult, setShowResult] = useState(false)
@@ -15,6 +17,7 @@ export const Home = () => {
   const [unit, setUnit] = useState('')
   const [cpf, setCpf] = useState('')
 
+  const dt = format(subDays(new Date(), 4), 'dd/MM/yyyy')
 
   if (showResult) {
     return (
@@ -29,40 +32,35 @@ export const Home = () => {
   }
 
   return (
-    <section className="bg-white">
-      <div className="space-y-8 py-4 px-2 md:px-4 mx-auto max-w-screen-md">
-        <h2 className="mb-4 text-2xl md:text-3xl tracking-tight font-extrabold text-center text-primary">
+    <section>
+      <div className="space-y-8">
+        <h2 className="mb-4 text-2xl md:text-3xl tracking-tight font-extrabold text-center">
           Inscrição infantil: fila de espera
         </h2>
-        <p className="mb-8 font-light text-center text-gray-500 sm:text-xl">
-          Consulte a fila de espera por atendimento da unidade escolar. (A lista
-          é atualizada mensalmente, conforme prevê a{' '}
-          <Button variant="link" size="link" asChild>
-            <a
-              href="https://portal.sme-mogidascruzes.sp.gov.br/storage/pages/cmu/lei_8137_2024-lista-de-espera.pdf"
-              target="_blank"
-            >
-              Lei Municipal nº 8.137, de 29 de julho de 2024
-            </a>
-          </Button>
-          )
+        <p className="mb-8 font-light text-center sm:text-xl">
+          Consulte a fila de espera por atendimento da unidade escolar.{' '}
+          <small>
+            (informação atualizada em {dt})
+          </small>
         </p>
-        <Tabs defaultValue="consulta" className="w-full">
-          <TabsList className="grid w-full h-auto grid-cols-2">
+        <Tabs defaultValue="consulta-por-protocolo" className="w-full">
+          <TabsList className="grid w-full h-auto grid-cols-2 p-4 ">
             <TabsTrigger
-              className="py-8 text-lg leading-5 whitespace-normal data-[state=active]:text-sky-200 data-[state=active]:bg-sky-700 text-slate-500 "
-              value="consulta"
+              className="py-8 text-lg leading-5 whitespace-normal data-[state=active]:text-accent data-[state=active]:bg-muted-foreground text-muted-foreground"
+              value="consulta-por-protocolo"
             >
               Consultar por protocolo
             </TabsTrigger>
+            
             <TabsTrigger
-              className="py-8 text-lg leading-5 whitespace-normal data-[state=active]:text-sky-200 data-[state=active]:bg-sky-700 text-slate-500 "
-              value="recuperar"
+              className="py-8 text-lg leading-5 whitespace-normal data-[state=active]:text-accent data-[state=active]:bg-muted-foreground text-muted-foreground"
+              value="consulta-por-unidade"
             >
               Consultar por setor e fase de ensino
             </TabsTrigger>
+            
           </TabsList>
-          <TabsContent value="consulta">
+          <TabsContent value="consulta-por-protocolo">
             <Card>
               <CardHeader>
                 <CardDescription>
@@ -78,11 +76,11 @@ export const Home = () => {
                   setCode(values.code),
                   setUnit(''),
                   setPhase('')
-                ]}/>
+                ]} />
               </CardContent>
             </Card>
           </TabsContent>
-          <TabsContent value="recuperar">
+          <TabsContent value="consulta-por-unidade">
             <Card>
               <CardHeader>
                 <CardDescription>
@@ -91,13 +89,15 @@ export const Home = () => {
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <FormSearchByUnit handleSubmit={(values) => [
-                  setShowResult(true),
-                  setCpf(''),
-                  setCode(''),
-                  setUnit(values.unit),
-                  setPhase(values.phase)
-                ]}/> 
+                <Suspense fallback={<FormSearchByUnitSkeleton />}>
+                  <FormSearchByUnit handleSubmit={(values) => [
+                    setShowResult(true),
+                    setCpf(''),
+                    setCode(''),
+                    setUnit(values.unit),
+                    setPhase(values.phase)
+                  ]} />
+                </Suspense>
               </CardContent>
             </Card>
           </TabsContent>
@@ -107,7 +107,7 @@ export const Home = () => {
 
           <Button asChild variant={'secondary'}>
             <a
-              href="https://portal.sme-mogidascruzes.sp.gov.br"
+              href="https://portal.sme-mogidascruzes.sp.gov.br/conteudo/inscricoes-abertas"
               target="_blank"
             >
               <ExternalLink />

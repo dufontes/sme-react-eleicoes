@@ -28,9 +28,9 @@ import {
   SelectTrigger,
   SelectValue,
 } from './ui/select'
+import { useFases, useUnidades } from '@/hooks/useApiQueries'
 import { PhaseType, UnitType } from '@/types'
-import { use } from 'react'
-import { fetchData } from '@/api'
+import { useState } from 'react'
 
 const formSchema = z.object({
   unit: z
@@ -42,12 +42,13 @@ const formSchema = z.object({
 })
 
 interface FormSearchByUnitProps {
-  handleSubmit: (values:z.infer<typeof formSchema>) => void
+  handleSubmit: (values: z.infer<typeof formSchema>) => void
 }
-export const FormSearchByUnit = ({handleSubmit}:FormSearchByUnitProps) => {
-  const units: UnitType[] = use(fetchData('/unidades'))
-  const phases: PhaseType[] = use(fetchData('/fases'))
+export const FormSearchByUnit = ({ handleSubmit }: FormSearchByUnitProps) => {
+    const [open, setOpen] = useState(false)
 
+    const { data: units  } = useUnidades()
+    const { data: phases  } = useFases()
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -67,26 +68,26 @@ export const FormSearchByUnit = ({handleSubmit}:FormSearchByUnitProps) => {
           render={({ field }) => (
             <FormItem className="grid grid-cols-3">
               <FormLabel>Escola/setor</FormLabel>
-              <Popover>
+            <Popover open={open} onOpenChange={setOpen}>
                 <PopoverTrigger asChild>
                   <FormControl>
                     <Button
                       variant="outline"
                       role="combobox"
                       className={cn(
-                        'w-full col-span-2 justify-between overflow-hidden',
+                        'w-full col-span-2 justify-between overflow-hidden font-normal',
                         !field.value && 'text-muted-foreground',
                       )}
                     >
                       {field.value
-                        ? units.find((unit) => unit.id.toString() === field.value)
+                        ? units.find((unit:UnitType) => unit.id.toString() === field.value)
                           ?.name
                         : '-- selecione --'}
                       <ChevronsUpDown className="opacity-50" />
                     </Button>
                   </FormControl>
                 </PopoverTrigger>
-                <PopoverContent className="w-full p-0">
+                <PopoverContent >
                   <Command
                     filter={(value, search, keywords) => {
                       const extendValue = value + ' ' + keywords?.join(' ')
@@ -101,13 +102,14 @@ export const FormSearchByUnit = ({handleSubmit}:FormSearchByUnitProps) => {
                     <CommandList>
                       <CommandEmpty>Nenhuma escola encontrada.</CommandEmpty>
                       <CommandGroup>
-                        {units.sort((a, b) => a.name > b.name ? 1 : -1).map((unit) => (
+                        {units.sort((a:UnitType, b:UnitType) => a.name > b.name ? 1 : -1).map((unit:UnitType) => (
                           <CommandItem
                             keywords={[unit.name, unit.sector]}
                             value={unit.id.toString()}
                             key={unit.id}
                             onSelect={() => {
                               form.setValue('unit', unit.id.toString())
+                              setOpen(false)
                             }}
                           >
                             {unit.name} - {unit.sector}
@@ -144,7 +146,7 @@ export const FormSearchByUnit = ({handleSubmit}:FormSearchByUnitProps) => {
                   </SelectTrigger>
                 </FormControl>
                 <SelectContent>
-                  {phases.map((i) => (
+                  {phases.map((i:PhaseType) => (
                     <SelectItem key={i.id} value={i.id.toString()}>
                       {i.name} - {i.description}
                     </SelectItem>
@@ -156,7 +158,7 @@ export const FormSearchByUnit = ({handleSubmit}:FormSearchByUnitProps) => {
           )}
         />
 
-        <Button className="bg-sky-700" variant={'default'} type="submit">
+        <Button type="submit">
           <Search /> Pesquisar
         </Button>
       </form>

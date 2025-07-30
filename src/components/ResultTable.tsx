@@ -26,14 +26,14 @@ export const ResultTable = ({ selected, items }: ResultTableProps) => {
             <TableHead>Data de inscrição</TableHead>
             <TableHead>Iniciais da criança</TableHead>
             <TableHead>Iniciais do responsável</TableHead>
-            <TableHead className="text-right">Situação*</TableHead>
+            <TableHead className="text-right">Situação</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody className="text-sm">
           {items.map((item, index) => (
             <TableRow
               key={index}
-              className={`${selected == item.code ? 'border-2 border-sky-700 rounded-lg bg-sky-50' : ''} `}
+              className={`${selected == item.code ? 'text-primary font-bold bg-primary/10' : ''} `}
             >
               <TableCell className="font-medium">{index + 1}º</TableCell>
               <TableCell>{item.code}</TableCell>
@@ -41,7 +41,7 @@ export const ResultTable = ({ selected, items }: ResultTableProps) => {
               <TableCell>{item.initials}</TableCell>
               <TableCell>{item.tutorInitials}</TableCell>
               <TableCell className="text-right">
-                <Badge className="bg-lime-300  text-xs " variant="outline">
+                <Badge variant={"warning"} >
                   {item.status} {item.registered && '*'}
                 </Badge>
               </TableCell>

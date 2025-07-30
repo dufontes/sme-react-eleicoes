@@ -80,7 +80,7 @@ export const FormSearchByCode = ({ handleSubmit }:FormSearchByCodeProps) => {
           )}
         />
 
-        <Button className="bg-sky-700" variant={'default'} type="submit">
+        <Button type="submit">
           <Search /> Pesquisar
         </Button>
       </form>

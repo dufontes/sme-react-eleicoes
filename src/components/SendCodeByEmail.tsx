@@ -136,11 +136,11 @@ const SendCodeByEmail = () => {
 
               <div className="grid grid-cols-2 gap-2">
                 <DialogClose asChild>
-                  <Button type="button" variant="secondary">
+                  <Button type="button" variant="outline">
                     Cancelar
                   </Button>
                 </DialogClose>
-                <Button className="bg-sky-700" type="submit">
+                <Button type="submit">
                   <Mail />
                   Enviar
                 </Button>

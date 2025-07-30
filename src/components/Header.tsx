@@ -1,4 +1,4 @@
-import logoImg from '../assets/brasao-pmmc.png'
+import logoImg from '../assets/brasao-pmmc-sme.png'
 
 const Header = () => {
   return (
