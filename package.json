@@ -1,12 +1,12 @@
 {
-  "name": "react-consulta-inscricao-infantil",
+  "name": "react-eleicoes",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "prod": "tsc -b && vite build --base=/consulta-inscricao-infantil",
+    "prod": "tsc -b && vite build --base=/eleicoes",
     "lint": "eslint .",
     "preview": "vite preview"
   },

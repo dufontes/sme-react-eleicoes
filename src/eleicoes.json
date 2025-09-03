@@ -1,0 +1,189 @@
+{
+	"data": [
+		{
+			"id": 1,
+			"entidade" : "CACS FUNDEB",
+			"periodo" : "05/2025",
+			"titulo": "01 VAGA PARA SUPLENTE DE REPRESENTANTES DOS ESTUDANTES DA EDUCAÇÃO BÁSICA PÚBLICA INDICADOS PELA ENTIDADE SECUNDARISTA",
+			"descricao": "Representantes dos Estudantes da Educação Básica Pública indicados pela entidade secundarista - 01 vaga para Suplente. Prazo para interposição de recurso das candidaturas: 05 e 08/09/2025, diretamente no Prédio da Secretaria Municipal de Educação, situado à Avenida Vereador Narciso Yague Guimarães, 02 - Centro Cívico, ou por meio do e-mail sme@se-pmmc.com.br. Divulgação dos resultados de interposição de recurso: a partir de 11/09/2025.",
+			"etapas": [
+				{
+					"id": 1,
+					"titulo": "Candidatura",
+					"inicio_dt": "2025-08-14 08:00",
+					"fim_dt": "2025-08-29 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 2,
+					"titulo": "Validação dos candidatos",
+					"inicio_dt": "2025-09-04 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": true
+				},
+				{
+					"id": 3,
+					"titulo": "Pleito",
+					"inicio_dt": "2025-09-12 08:00",
+					"fim_dt": "2025-09-19 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 4,
+					"titulo": "Resultado",
+					"inicio_dt": "2025-09-24 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": false
+				}
+			]
+		},
+		{
+			"id": 2,
+			"entidade" : "CACS FUNDEB",
+			"periodo" : "05/2025",
+			"titulo": "01 VAGA PARA TITULAR E 01 VAGA PARA SUPLENTE DE REPRESENTANTES DAS ORGANIZAÇÕES DA SOCIEDADE CIVIL",
+			"descricao": "Representantes das Organizações da Sociedade Civil - 01 vaga para Titular e 01 vaga para Suplente. Prazo para interposição de recurso das candidaturas: 05 e 08/09/2025, diretamente no Prédio da Secretaria Municipal de Educação, situado à Avenida Vereador Narciso Yague Guimarães, 02 - Centro Cívico, ou por meio do e-mail sme@se-pmmc.com.br. Divulgação dos resultados de interposição de recurso: a partir de 11/09/2025.",
+			"etapas": [
+				{
+					"id": 1,
+					"titulo": "Candidatura",
+					"inicio_dt": "2025-08-14 08:00",
+					"fim_dt": "2025-08-29 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 2,
+					"titulo": "Validação dos candidatos",
+					"inicio_dt": "2025-09-04 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": true
+				},
+				{
+					"id": 3,
+					"titulo": "Pleito",
+					"inicio_dt": "2025-09-12 08:00",
+					"fim_dt": "2025-09-19 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 4,
+					"titulo": "Resultado",
+					"inicio_dt": "2025-09-24 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": false
+				}
+			]
+		},
+		{
+			"id": 3,
+			"entidade" : "CACS FUNDEB",
+			"periodo" : "05/2025",
+			"titulo": "01 VAGA PARA TITULAR E 01 VAGA PARA SUPLENTE DE REPRESENTANTES DOS ESTUDANTES DA EDUCAÇÃO BÁSICA PÚBLICA MUNICIPAL",
+			"descricao": "Representantes dos Estudantes da Educação Básica Pública indicados pela entidade secundarista - 01 vaga para Suplente. Prazo para interposição de recurso das candidaturas: 05 e 08/09/2025, diretamente no Prédio da Secretaria Municipal de Educação, situado à Avenida Vereador Narciso Yague Guimarães, 02 - Centro Cívico, ou por meio do e-mail sme@se-pmmc.com.br. Divulgação dos resultados de interposição de recurso: a partir de 11/09/2025.",
+			"etapas": [
+				{
+					"id": 1,
+					"titulo": "Candidatura",
+					"inicio_dt": "2025-08-14 08:00",
+					"fim_dt": "2025-08-29 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 2,
+					"titulo": "Validação dos candidatos",
+					"inicio_dt": "2025-09-04 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": true
+				},
+				{
+					"id": 3,
+					"titulo": "Pleito",
+					"inicio_dt": "2025-09-12 08:00",
+					"fim_dt": "2025-09-19 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 4,
+					"titulo": "Resultado",
+					"inicio_dt": "2025-09-24 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": false
+				}
+			]
+		},
+		{
+			"id": 4,
+			"entidade" : "CACS FUNDEB",
+			"periodo" : "05/2025",
+			"titulo": "01 VAGA PARA TITULAR E 02 VAGAS PARA SUPLENTES DE REPRESENTANTES DOS PAIS DE ALUNOS DE EDUCAÇÃO BÁSICA PÚBLICA MUNICIPAL",
+			"descricao": "Representantes dos Pais de Alunos de Educação Básica Pública Municipal - 01 vaga para Titular e 02 vagas para Suplentes. Prazo para interposição de recurso das candidaturas: 05 e 08/09/2025, diretamente no Prédio da Secretaria Municipal de Educação, situado à Avenida Vereador Narciso Yague Guimarães, 02 - Centro Cívico, ou por meio do e-mail sme@se-pmmc.com.br. Divulgação dos resultados de interposição de recurso: a partir de 11/09/2025.",
+			"etapas": [
+				{
+					"id": 1,
+					"titulo": "Candidatura",
+					"inicio_dt": "2025-08-14 08:00",
+					"fim_dt": "2025-08-29 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 2,
+					"titulo": "Validação dos candidatos",
+					"inicio_dt": "2025-09-04 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": true
+				},
+				{
+					"id": 3,
+					"titulo": "Pleito",
+					"inicio_dt": "2025-09-12 08:00",
+					"fim_dt": "2025-09-19 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 4,
+					"titulo": "Resultado",
+					"inicio_dt": "2025-09-24 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": false
+				}
+			]
+		},
+		{
+			"id": 5,
+			"entidade" : "CONSELHO MUNICIPAL DE EDUCAÇÃO (CME)",
+			"periodo" : "05/2025",
+			"titulo": "01 VAGA PARA SUPLENTE DE REPRESENTANTE DE ASSOCIAÇÕES DE PAIS E MESTRES (APM) DE ESCOLAS MUNICIPAIS",
+			"descricao": "Representante de Associações de Pais e Mestres (APM) de escolas municipais - 1 vagas para Suplente. Prazo para interposição de recurso das candidaturas: 05 e 08/09/2025, diretamente no Prédio da Secretaria Municipal de Educação, situado à Avenida Vereador Narciso Yague Guimarães, 02 - Centro Cívico, ou por meio do e-mail sme@se-pmmc.com.br. Divulgação dos resultados de interposição de recurso: a partir de 11/09/2025.",
+			"etapas": [
+				{
+					"id": 1,
+					"titulo": "Candidatura",
+					"inicio_dt": "2025-08-14 08:00",
+					"fim_dt": "2025-08-29 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 2,
+					"titulo": "Validação dos candidatos",
+					"inicio_dt": "2025-09-04 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": true
+				},
+				{
+					"id": 3,
+					"titulo": "Pleito",
+					"inicio_dt": "2025-09-12 08:00",
+					"fim_dt": "2025-09-19 17:00",
+					"ativo_flg": false
+				},
+				{
+					"id": 4,
+					"titulo": "Resultado",
+					"inicio_dt": "2025-09-24 14:00",
+					"fim_dt": "2025-10-24 17:00",
+					"ativo_flg": false
+				}
+			]
+		}
+	]
+}

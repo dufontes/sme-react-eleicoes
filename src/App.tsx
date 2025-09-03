@@ -7,6 +7,8 @@ import {
 } from '@tanstack/react-query'
 import { Card, CardContent } from './components/ui/card'
 
+import { HomePage } from './components/HomePage'
+
 const queryClient = new QueryClient()
 
 export function App() {
@@ -17,7 +19,7 @@ export function App() {
         <Card className="grow mx-auto w-full min-w-0 max-w-3xl">
           <CardContent>
             <QueryClientProvider client={queryClient}>
-              <div>Content</div>
+              <HomePage />
             </QueryClientProvider>
           </CardContent>
         </Card>
