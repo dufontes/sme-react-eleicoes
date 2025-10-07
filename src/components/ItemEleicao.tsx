@@ -20,23 +20,8 @@ interface ItemEleicaoProps {
   urlResulta?: string
 }
 
-export const ItemEleicao = ({
-  titulo,
-  periodoCandidatura,
-  descricaoCandidatura,
-  tituloLinkCandidatura,
-  urlCandidatura,
-  periodoValidacao,
-  tituloLinkValidacao,
-  urlValidacao,
-  periodoPleito,
-  tituloLinkPleito,
-  urlPleito,
-  periodoResulta,
-  descricaoResulta,
-  tituloLinkResulta,
-  urlResulta,
-}: ItemEleicaoProps) => {
+export const ItemEleicao = ({  titulo,  periodoCandidatura,  descricaoCandidatura,  tituloLinkCandidatura,  urlCandidatura,  periodoValidacao,  tituloLinkValidacao,  urlValidacao,  periodoPleito,
+  tituloLinkPleito,  urlPleito,  periodoResulta,  descricaoResulta,  tituloLinkResulta,  urlResulta,}: ItemEleicaoProps) => {
   return (
     <div className="">
       <div className="w-180 flex items-center border-gray-200 rounded-sm shadow-2xl mt-4">
